@@ -1,0 +1,23 @@
+Hello team,
+
+Please reach out to the following contacts for the project:
+- John Doe: john.doe@example.com (Project Manager)
+- Jane Smith: jane.smith@company.org (Developer)
+- Bob Johnson: bob.johnson@gmail.com (Designer)
+- Alice Wang: alice.wang@university.edu (Researcher)
+
+Also CC: support@helpdesk.com and admin@codealpha.tech
+
+Invalid entries (should NOT match):
+- not-an-email
+- @missinglocal.com
+- missingdomain@
+- test@@double.com
+
+Extra contacts:
+noreply@notifications.io
+hr@intern.codealpha.tech
+team.lead2024@startup.co
+
+Best regards,
+The Automation Team
